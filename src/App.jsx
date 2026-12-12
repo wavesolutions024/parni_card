@@ -4,6 +4,7 @@ import instagram from './assets/insta.png'
 import facebook from './assets/facebook.webp'
 import google from './assets/goggle.webp'
 import website from './assets/website.png'
+import whastapp from './assets/whatsapp.webp'
 
 const socialLinks = [
   {
@@ -30,6 +31,12 @@ const socialLinks = [
     href: 'https://parnijewellers.com/',
     icon: website,
   },
+  {
+    name: 'Whatsapp',
+    detail: 'Chat On Whatsapp',
+    href: 'https://wa.me/919175164016',
+    icon: whastapp,
+  },
 ]
 
 function downloadContact() {
@@ -38,9 +45,11 @@ function downloadContact() {
     'VERSION:3.0',
     'FN:Parni Jewellers',
     'ORG:Parni Jewellers',
+    'TEL;TYPE=CELL:+919175164016',
     'URL:https://parnijewellers.com/',
     'X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/parni_jewellers/',
     'X-SOCIALPROFILE;TYPE=facebook:https://www.facebook.com/profile.php?id=61593795282916',
+    'X-SOCIALPROFILE;TYPE=whatsapp:https://wa.me/919175164016',
     'END:VCARD',
   ].join('\r\n')
   const file = new Blob([vCard], { type: 'text/vcard;charset=utf-8' })
